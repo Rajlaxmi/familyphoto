@@ -373,8 +373,12 @@
     };
   }
 
+  // Order mosaic so hero-triptych prints (#1, #2, #8) sit near the end rather than repeating directly beneath the hero
+  const MOSAIC_ORDER = [18, 12, 11, 19, 9, 13, 4, 5, 6, 10, 7, 17, 3, 14, 15, 16, 1, 2, 8];
+
   function getFilteredPhotos() {
-    return PHOTOGRAPHS.filter((p) => {
+    const ordered = MOSAIC_ORDER.map((id) => PHOTOGRAPHS.find((p) => p.id === id)).filter(Boolean);
+    return ordered.filter((p) => {
       if (groupDuplicates && p.isDuplicateExtra) return false;
       if (activeChapter !== 'all' && p.chapter !== activeChapter) return false;
       return true;
