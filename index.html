@@ -3,34 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RAILA — Family Archive, Original Photographs &amp; Memorabilia</title>
-  <meta name="description" content="An heirloom family photography archive and memorabilia collection featuring nineteen original prints, stories of family love, and keepsakes." />
+  <title>RAILA — Family Photographs &amp; Memorabilia</title>
+  <meta name="description" content="Nineteen original family photographs and keepsakes." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Caveat:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&amp;family=Questrial&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Subtle ambient warm paper grain -->
   <div class="ambient-paper" aria-hidden="true"></div>
 
-  <!-- Pixieset-inspired Minimal Gallery Header -->
+  <!-- Minimal Pixieset Header -->
   <header class="site-header" id="top">
     <div class="header-inner">
       <a href="#top" class="brand-wordmark" aria-label="Raila Family Archive Home">
         <span class="wordmark-main" id="brandNameDisplay">RAILA</span>
-        <span class="wordmark-sub">FAMILY ARCHIVE &amp; KEEPSAKES</span>
+        <span class="wordmark-sub">FAMILY ARCHIVE</span>
       </a>
 
       <nav class="header-inline-nav" aria-label="Primary sections">
-        <a href="#family-love">OUR LOVE STORY</a>
-        <a href="#gallery">ORIGINAL PRINTS</a>
+        <a href="#gallery">PHOTOGRAPHS</a>
         <a href="#memorabilia">MEMORABILIA</a>
-        <a href="#memory-book">MEMORY BOOK</a>
+        <a href="#family-love">FAMILY LOVE</a>
+        <a href="#memory-book">NOTES</a>
       </nav>
 
       <div class="header-right-controls">
-        <button type="button" class="micro-action-btn" id="btnHeaderSlideshow" title="Play full-screen family slideshow">
+        <button type="button" class="micro-action-btn" id="btnHeaderSlideshow" title="Play slideshow">
           ▶ SLIDESHOW
         </button>
         <button type="button" class="nav-toggle-lines" id="btnOpenMenu" aria-label="Open full-screen menu" aria-expanded="false" aria-controls="fullscreenMenu">
@@ -41,301 +40,200 @@
     </div>
   </header>
 
-  <!-- Pixieset Full-Screen Ivory Navigation Overlay -->
+  <!-- Full-Screen Ivory Navigation Overlay -->
   <div class="fullscreen-menu" id="fullscreenMenu" hidden aria-modal="true" role="dialog" aria-label="Site navigation">
     <button type="button" class="menu-close-btn" id="btnCloseMenu" aria-label="Close menu">✕</button>
     <div class="menu-overlay-center">
-      <p class="menu-eyebrow">RAILA FAMILY HEIRLOOM COLLECTION</p>
+      <p class="menu-eyebrow">RAILA FAMILY COLLECTION</p>
       <nav class="overlay-nav-links">
-        <a href="#top" data-menu-link>HOME TRIPTYCH</a>
-        <a href="#family-love" data-menu-link>FAMILY LOVE &amp; ROOTS</a>
-        <a href="#gallery" data-menu-link>19 ORIGINAL PHOTOGRAPHS</a>
-        <a href="#memorabilia" data-menu-link>MEMORABILIA KEEPSAKES</a>
-        <a href="#memory-book" data-menu-link>FAMILY MEMORY BOOK</a>
+        <a href="#top" data-menu-link>HOME</a>
+        <a href="#gallery" data-menu-link>ORIGINAL PHOTOGRAPHS</a>
+        <a href="#memorabilia" data-menu-link>MEMORABILIA</a>
+        <a href="#family-love" data-menu-link>FAMILY LOVE</a>
+        <a href="#memory-book" data-menu-link>MEMORY NOTES</a>
       </nav>
       <div class="menu-overlay-actions">
-        <button type="button" class="btn-sage" id="btnOverlayPersonalize">Personalize Dedication</button>
+        <button type="button" class="btn-sage" id="btnOverlayPersonalize">Edit Dedication</button>
       </div>
     </div>
   </div>
 
   <main>
-    <!-- 1. Pixieset Portfolio_2 Opening Hero Triptych over Subtle Family Love Watercolor -->
+    <!-- 1. Opening 3-Up Hero Triptych over Subtle Family Love Watercolor Backdrop -->
     <section class="hero-triptych-section" aria-label="Featured family photographs">
       <div class="hero-ambient-wash" aria-hidden="true"></div>
       <div class="gallery-container">
         <div class="triptych-grid">
-          <figure class="triptych-item" data-open-id="1" tabindex="0" role="button" aria-label="Open Photograph 01: Family Lunch Together Under the Trees">
+          <figure class="triptych-item" data-open-id="1" tabindex="0" role="button" aria-label="Open Photograph 01: Shared Thalis Under the Trees">
             <div class="triptych-img-frame">
-              <img src="./Screenshot 2026-11-28 at 2.56.35%E2%80%AFPM.png" alt="Maa serving lunch on steel thalis while the family smiles around an outdoor table under the trees" style="object-position: center 38%;" />
+              <img src="./Screenshot 2026-11-28 at 2.56.35%E2%80%AFPM.png" alt="Maa serving lunch on steel thalis while the family smiles around an outdoor table" style="object-position: center 38%;" />
             </div>
-            <figcaption class="triptych-hover-meta">
-              <span>01 · SHARED THALIS UNDER THE TREES</span>
-            </figcaption>
+            <figcaption class="triptych-hover-meta"><span>01 · SHARED THALIS</span></figcaption>
           </figure>
 
-          <figure class="triptych-item" data-open-id="2" tabindex="0" role="button" aria-label="Open Photograph 02: Mother and Four Children by the Sea">
+          <figure class="triptych-item" data-open-id="2" tabindex="0" role="button" aria-label="Open Photograph 02: Together Before the Sea">
             <div class="triptych-img-frame">
-              <img src="./Screenshot 2026-11-28 at 2.56.46%E2%80%AFPM.png" alt="Mother and four children standing shoulder-to-shoulder before the open sea horizon" style="object-position: center 22%;" />
+              <img src="./Screenshot 2026-11-28 at 2.56.46%E2%80%AFPM.png" alt="Mother and four children standing together before the sea horizon" style="object-position: center 22%;" />
             </div>
-            <figcaption class="triptych-hover-meta">
-              <span>02 · TOGETHER BEFORE THE SEA TIDE</span>
-            </figcaption>
+            <figcaption class="triptych-hover-meta"><span>02 · BY THE SEA</span></figcaption>
           </figure>
 
           <figure class="triptych-item" data-open-id="8" tabindex="0" role="button" aria-label="Open Photograph 08: Evening of Glowing Candles">
             <div class="triptych-img-frame">
-              <img src="./Screenshot 2026-11-28 at 2.57.31%E2%80%AFPM.png" alt="Five children smiling behind a table glowing with dozens of lit wax candles" style="object-position: center 42%;" />
+              <img src="./Screenshot 2026-11-28 at 2.57.31%E2%80%AFPM.png" alt="Five children smiling behind a table of lit candles" style="object-position: center 42%;" />
             </div>
-            <figcaption class="triptych-hover-meta">
-              <span>08 · A TABLE OF FORTY GLOWING CANDLES</span>
-            </figcaption>
+            <figcaption class="triptych-hover-meta"><span>08 · CANDLELIGHT</span></figcaption>
           </figure>
-        </div>
-
-        <div class="hero-whisper-bar">
-          <span class="whisper-tag">NINETEEN UNTOUCHED ORIGINAL PRINTS</span>
-          <span class="whisper-sep" aria-hidden="true">—</span>
-          <span class="whisper-note">Click any photograph to view full resolution or flip over to read family pencil notes</span>
         </div>
       </div>
     </section>
 
-    <!-- 2. Background Showing Family Love — Watercolor Mural & Editorial Story Band -->
+    <!-- 2. All 19 Original Photographs — Immediately Below Hero Triptych (Pixieset Style) -->
+    <section class="complete-gallery-section" id="gallery">
+      <div class="gallery-container">
+        <div class="gallery-controls-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter family photographs by chapter">
+            <button type="button" class="filter-tab active" data-chapter="all" role="tab" aria-selected="true">
+              ALL <span id="badgeCountAll">(19)</span>
+            </button>
+            <button type="button" class="filter-tab" data-chapter="journeys" role="tab" aria-selected="false">
+              JOURNEYS <span>(6)</span>
+            </button>
+            <button type="button" class="filter-tab" data-chapter="home" role="tab" aria-selected="false">
+              HOME <span>(3)</span>
+            </button>
+            <button type="button" class="filter-tab" data-chapter="studio" role="tab" aria-selected="false">
+              STUDIO <span>(3)</span>
+            </button>
+            <button type="button" class="filter-tab" data-chapter="school" role="tab" aria-selected="false">
+              SCHOOL <span>(7)</span>
+            </button>
+          </div>
+
+          <div class="view-options">
+            <label class="dedupe-toggle" title="Group the 3 duplicate copies of the primary class portrait">
+              <input type="checkbox" id="chkGroupDuplicates" />
+              <span>GROUP DUPLICATES</span>
+            </label>
+
+            <div class="mode-switch" role="group" aria-label="Gallery style">
+              <button type="button" class="mode-btn active" data-mode="mosaic">MOSAIC</button>
+              <button type="button" class="mode-btn" data-mode="keepsake">POLAROIDS</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="justifiedGallery" class="justified-gallery" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 3. Pixieset Asymmetrical Centerpiece (Konark, Victoria Memorial & Birthday) -->
+    <section class="heritage-showcase-section" aria-label="Editorial centerpiece photographs">
+      <div class="gallery-container">
+        <div class="asymmetrical-triptych">
+          <figure class="asym-flank" data-open-id="12" tabindex="0" role="button" aria-label="Open Photograph 12: Victoria Memorial">
+            <div class="asym-img-wrap">
+              <img src="./assets/print-12-upright.png" alt="Family on the marble steps of Victoria Memorial" />
+            </div>
+            <figcaption class="minimal-caption">VICTORIA MEMORIAL</figcaption>
+          </figure>
+
+          <figure class="asym-center" data-open-id="18" tabindex="0" role="button" aria-label="Open Photograph 18: Konark Sun Wheel">
+            <div class="asym-img-wrap">
+              <img src="./Screenshot 2026-11-28 at 2.58.29%E2%80%AFPM.png" alt="Family of five before the carved stone wheel at Konark" />
+            </div>
+            <figcaption class="minimal-caption">KONARK SUN TEMPLE</figcaption>
+          </figure>
+
+          <figure class="asym-flank" data-open-id="11" tabindex="0" role="button" aria-label="Open Photograph 11: Home Birthday">
+            <div class="asym-img-wrap">
+              <img src="./Screenshot 2026-11-28 at 2.57.49%E2%80%AFPM.png" alt="Family gathered around a birthday cake" />
+            </div>
+            <figcaption class="minimal-caption">BIRTHDAY WISHES</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Concise Family Love Watercolor Backdrop Card -->
     <section class="family-love-section" id="family-love">
       <div class="family-love-mural-card">
         <div class="family-love-bg-art" aria-hidden="true"></div>
         <div class="family-love-content">
-          <p class="tracked-subtitle">WHERE OUR HEARTS BELONG · ROOTS &amp; REMEMBRANCE</p>
-          <h1 class="display-heading" id="albumHeading">BUILT ON QUIET, EVERYDAY FAMILY LOVE</h1>
+          <p class="tracked-subtitle">ROOTS &amp; TOGETHERNESS</p>
+          <h1 class="display-heading" id="albumHeading">QUIET, EVERYDAY FAMILY LOVE</h1>
           <p class="editorial-lead" id="albumDedication">
-            Long before digital timelines, our family’s love was pressed into glossy photo-studio prints and tucked carefully inside biscuit tins and wooden almirahs — Maa leaning over the lunch table to serve everyone first, Baba and Maa standing proud before the carved stone wheel at Konark, older sisters holding younger hands by the sea breeze, and cousins crowded close around flickering birthday candles.
+            Shared steel thalis under the trees, salt wind by the ocean, carved stone wheels at Konark, and forty candles glowing in one room.
           </p>
-
           <blockquote class="love-quote">
-            “Photographs fade at the corners, yet the warmth of the hands holding us inside the frame stays bright forever.”
+            “Prints fade at the corners, yet the warmth of the hands inside the frame stays bright.”
           </blockquote>
-
           <div class="love-cta-row">
-            <a href="#gallery" class="btn-sage">Explore All 19 Original Prints</a>
-            <a href="#memorabilia" class="btn-outline-bronze">Open Memorabilia Drawer</a>
-            <button type="button" class="btn-text-bronze" id="btnEditDedication">✎ Edit Family Dedication</button>
-          </div>
-
-          <div class="love-pillars" aria-label="Archive highlights">
-            <div class="pillar-stat">
-              <span class="pillar-num">19</span>
-              <span class="pillar-label">ORIGINAL FAMILY PRINTS</span>
-            </div>
-            <div class="pillar-stat">
-              <span class="pillar-num">04</span>
-              <span class="pillar-label">HEIRLOOM KEEPSAKES</span>
-            </div>
-            <div class="pillar-stat">
-              <span class="pillar-num">∞</span>
-              <span class="pillar-label">STORIES PASSED DOWN</span>
-            </div>
+            <button type="button" class="btn-text-bronze" id="btnEditDedication">✎ Personalize</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. Pixieset Asymmetrical Heritage Feature Triptych -->
-    <section class="heritage-showcase-section" aria-label="Editorial centerpiece photographs">
-      <div class="gallery-container">
-        <div class="section-heading-center">
-          <p class="tracked-subtitle">GENERATIONS SIDE BY SIDE</p>
-          <h2 class="section-heading">STONE WHEELS, MARBLE STEPS &amp; CANDLELIGHT</h2>
-        </div>
-
-        <div class="asymmetrical-triptych">
-          <!-- Left Landscape Flank (#12 Upright Victoria Memorial) -->
-          <figure class="asym-flank" data-open-id="12" tabindex="0" role="button" aria-label="Open Photograph 12: On the Marble Steps of Victoria Memorial">
-            <div class="asym-img-wrap">
-              <img src="./assets/print-12-upright.png" alt="Family standing together in bright sarees, red kurta, and white dress on the marble steps of Victoria Memorial" />
-            </div>
-            <figcaption class="minimal-caption">12 · MARBLE ARCHES AT VICTORIA MEMORIAL</figcaption>
-          </figure>
-
-          <!-- Center Tall Vertical Centerpiece (#18 Konark Family of Five) -->
-          <figure class="asym-center" data-open-id="18" tabindex="0" role="button" aria-label="Open Photograph 18: Family Before the Great Sun Wheel at Konark">
-            <div class="asym-img-wrap">
-              <img src="./Screenshot 2026-11-28 at 2.58.29%E2%80%AFPM.png" alt="Family of five standing together before the intricately carved stone wheel of Konark Sun Temple" />
-            </div>
-            <figcaption class="minimal-caption">18 · FAMILY BEFORE THE GREAT WHEEL AT KONARK</figcaption>
-          </figure>
-
-          <!-- Right Landscape Flank (#11 Birthday Cake & Sarees) -->
-          <figure class="asym-flank" data-open-id="11" tabindex="0" role="button" aria-label="Open Photograph 11: Birthday Cake Surrounded by Family Love">
-            <div class="asym-img-wrap">
-              <img src="./Screenshot 2026-11-28 at 2.57.49%E2%80%AFPM.png" alt="Family aunts, mother, cousins, and siblings gathered lovingly around a candlelit birthday cake" />
-            </div>
-            <figcaption class="minimal-caption">11 · BIRTHDAY WISHES &amp; GATHERED SAREES</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Family Memorabilia Drawer (Set Over Custom Pressed-Marigold & Locket Linen Background) -->
+    <!-- 5. Compact Tactile Memorabilia Keepsakes -->
     <section class="memorabilia-section" id="memorabilia">
       <div class="memorabilia-canvas-wrap">
         <div class="memorabilia-bg-art" aria-hidden="true"></div>
 
         <div class="gallery-container memorabilia-inner">
-          <div class="section-heading-center">
-            <p class="tracked-subtitle">KEEPSAKES FROM THE ALMIRAH TIN</p>
-            <h2 class="section-heading">THE FAMILY MEMORABILIA DRAWER</h2>
-            <p class="section-subcopy">
-              Tucked beside the photographs are the little paper artifacts of growing up together — excursion postcards, convent school crests, neighborhood photo-studio sleeves, and handwritten blessings. Select any keepsake to filter its photographs below.
-            </p>
+          <div class="section-heading-center compact">
+            <p class="tracked-subtitle">FROM THE KEEPSAKE TIN</p>
+            <h2 class="section-heading">FAMILY MEMORABILIA</h2>
           </div>
 
           <div class="memorabilia-grid">
-            <!-- Artifact 1: Postcard & Excursion Stub -->
-            <article class="artifact-card artifact-postcard" data-filter-chapter="journeys" tabindex="0" role="button" aria-label="Filter gallery to Journeys and Outings (6 prints)">
+            <article class="artifact-card artifact-postcard" data-filter-chapter="journeys" tabindex="0" role="button" aria-label="Filter to Journeys (6 prints)">
               <div class="artifact-top-meta">
                 <span class="artifact-code">POSTMARK · ODISHA &amp; KOLKATA</span>
-                <span class="artifact-stamp" aria-hidden="true">☸ 6 PRINTS</span>
+                <span class="artifact-stamp">☸ 6 PRINTS</span>
               </div>
-              <h3 class="artifact-title">KONARK SUN WHEEL &amp; COASTAL EXCURSIONS</h3>
-              <p class="artifact-handwriting">
-                “Standing small beside the ancient stone Chakra, holding the temple spire in the sun, sea waves behind Maa, marble steps, and zebras at the zoo…”
-              </p>
-              <div class="artifact-footer">
-                <span class="artifact-tag">PRINTS #01, #02, #12, #13, #18, #19</span>
-                <span class="artifact-cta">VIEW CHAPTER →</span>
-              </div>
+              <h3 class="artifact-title">KONARK &amp; COASTAL TRIPS</h3>
+              <p class="artifact-handwriting">“Sun Temple stone wheel, sea waves, marble steps &amp; zoo afternoon…”</p>
             </article>
 
-            <!-- Artifact 2: Convent School Blazer Badge & Jubilee Programme -->
-            <article class="artifact-card artifact-school" data-filter-chapter="school" tabindex="0" role="button" aria-label="Filter gallery to School Days and Silver Jubilee Stage (7 prints)">
+            <article class="artifact-card artifact-school" data-filter-chapter="school" tabindex="0" role="button" aria-label="Filter to School & Stage (7 prints)">
               <div class="artifact-top-meta">
-                <span class="artifact-code">ESTD 1982 · ST. JOSEPH’S CONVENT</span>
-                <span class="artifact-stamp" aria-hidden="true">✦ 7 PRINTS</span>
+                <span class="artifact-code">ESTD 1982 · ST. JOSEPH’S</span>
+                <span class="artifact-stamp">✦ 7 PRINTS</span>
               </div>
-              <h3 class="artifact-title">MAROON BLAZERS &amp; SILVER JUBILEE STAGE</h3>
-              <p class="artifact-handwriting">
-                “Cross-legged on woven veranda mats in pink uniforms, costumed actors beneath paper bells, and senior rows in crisp maroon convent blazers…”
-              </p>
-              <div class="artifact-footer">
-                <span class="artifact-tag">PRINTS #03, #06, #07, #10, #14–#16</span>
-                <span class="artifact-cta">VIEW CHAPTER →</span>
-              </div>
+              <h3 class="artifact-title">BLAZERS &amp; JUBILEE STAGE</h3>
+              <p class="artifact-handwriting">“Veranda mats, Silver Jubilee stage robes &amp; maroon convent blazers…”</p>
             </article>
 
-            <!-- Artifact 3: Vintage Photo Studio Paper Sleeve -->
-            <article class="artifact-card artifact-studio" data-filter-chapter="studio" tabindex="0" role="button" aria-label="Filter gallery to Studio Portraits (3 prints)">
+            <article class="artifact-card artifact-studio" data-filter-chapter="studio" tabindex="0" role="button" aria-label="Filter to Studio Portraits (3 prints)">
               <div class="artifact-top-meta">
-                <span class="artifact-code">STUDIO NEGATIVE SLEEVE · KEEP FLAT</span>
-                <span class="artifact-stamp" aria-hidden="true">◉ 3 PRINTS</span>
+                <span class="artifact-code">STUDIO SLEEVE · KEEP FLAT</span>
+                <span class="artifact-stamp">◉ 3 PRINTS</span>
               </div>
-              <h3 class="artifact-title">PAINTED WATERFALLS &amp; WOVEN STUDIO CHAIR</h3>
-              <p class="artifact-handwriting">
-                “Dressed in pressed ties and matching white headbands before painted lakeside villas, leaning on white ironwork while the youngest sits in front…”
-              </p>
-              <div class="artifact-footer">
-                <span class="artifact-tag">PRINTS #04, #09, #17</span>
-                <span class="artifact-cta">VIEW CHAPTER →</span>
-              </div>
+              <h3 class="artifact-title">PAINTED STUDIO BACKDROPS</h3>
+              <p class="artifact-handwriting">“White ironwork railing, matching headbands &amp; the woven studio chair…”</p>
             </article>
 
-            <!-- Artifact 4: Candlelight & Home Blessing Card -->
-            <article class="artifact-card artifact-hearth" data-filter-chapter="home" tabindex="0" role="button" aria-label="Filter gallery to Home and Candlelight Celebrations (3 prints)">
+            <article class="artifact-card artifact-hearth" data-filter-chapter="home" tabindex="0" role="button" aria-label="Filter to Home & Candlelight (3 prints)">
               <div class="artifact-top-meta">
-                <span class="artifact-code">HOME HEARTH · EVENING BLESSINGS</span>
-                <span class="artifact-stamp" aria-hidden="true">🕯 3 PRINTS</span>
+                <span class="artifact-code">HOME HEARTH</span>
+                <span class="artifact-stamp">🕯 3 PRINTS</span>
               </div>
-              <h3 class="artifact-title">FORTY WAX CANDLES &amp; BIRTHDAY CAKE</h3>
-              <p class="artifact-handwriting">
-                “Every candle reflected in the tabletop, wide toddler eyes in coral pink, and warm hands guiding the birthday knife surrounded by family…”
-              </p>
-              <div class="artifact-footer">
-                <span class="artifact-tag">PRINTS #05, #08, #11</span>
-                <span class="artifact-cta">VIEW CHAPTER →</span>
-              </div>
+              <h3 class="artifact-title">CANDLES &amp; BIRTHDAYS</h3>
+              <p class="artifact-handwriting">“Forty glowing candles, coral-pink smiles &amp; birthday cake…”</p>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. Complete Justified Original Gallery (Pixieset Justified Mosaic + Polaroid Toggle) -->
-    <section class="complete-gallery-section" id="gallery">
-      <div class="gallery-container">
-        <div class="section-heading-center">
-          <p class="tracked-subtitle">COMPLETE UNCROPPED COLLECTION</p>
-          <h2 class="section-heading">ALL NINETEEN ORIGINAL PHOTOGRAPHS</h2>
-          <p class="section-subcopy">
-            Every photograph below is displayed in its full natural aspect ratio without cropping faces or edges. Click any image to inspect, zoom, or flip to write on the reverse side.
-          </p>
-        </div>
-
-        <!-- Minimal Editorial Filter Bar -->
-        <div class="gallery-controls-bar">
-          <div class="filter-tabs" role="tablist" aria-label="Filter family photographs by chapter">
-            <button type="button" class="filter-tab active" data-chapter="all" role="tab" aria-selected="true">
-              ALL PRINTS <span id="badgeCountAll">(19)</span>
-            </button>
-            <button type="button" class="filter-tab" data-chapter="journeys" role="tab" aria-selected="false">
-              JOURNEYS &amp; KONARK <span>(6)</span>
-            </button>
-            <button type="button" class="filter-tab" data-chapter="home" role="tab" aria-selected="false">
-              HOME &amp; CANDLELIGHT <span>(3)</span>
-            </button>
-            <button type="button" class="filter-tab" data-chapter="studio" role="tab" aria-selected="false">
-              STUDIO PORTRAITS <span>(3)</span>
-            </button>
-            <button type="button" class="filter-tab" data-chapter="school" role="tab" aria-selected="false">
-              SCHOOL &amp; STAGE <span>(7)</span>
-            </button>
-          </div>
-
-          <div class="view-options">
-            <label class="dedupe-toggle" title="Prints #14, #15, and #16 are three physical copies of the same primary class portrait">
-              <input type="checkbox" id="chkGroupDuplicates" />
-              <span>GROUP 3 DUPLICATE CLASS PRINTS</span>
-            </label>
-
-            <div class="mode-switch" role="group" aria-label="Gallery style">
-              <button type="button" class="mode-btn active" data-mode="mosaic">GALLERY MOSAIC</button>
-              <button type="button" class="mode-btn" data-mode="keepsake">POLAROID KEEPSAKES</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Dynamic Justified Row Mosaic / Polaroid Grid -->
-        <div id="justifiedGallery" class="justified-gallery" aria-live="polite"></div>
-      </div>
-    </section>
-
-    <!-- 6. Editorial Stacked Diptych Moment (Pixieset grid_galleries_4 Homage: Konark Pair) -->
-    <section class="editorial-diptych-section" aria-label="Konark Sun Temple paired memory">
-      <div class="diptych-narrow-column">
-        <p class="tracked-subtitle center-text">PAIRED MEMORY · SUN TEMPLE AT KONARK</p>
-        <div class="stacked-diptych">
-          <figure class="diptych-frame" data-open-id="1" tabindex="0" role="button" aria-label="View Family Lunch Photograph">
-            <img src="./Screenshot 2026-11-28 at 2.56.35%E2%80%AFPM.png" alt="Family lunch under the trees" />
-          </figure>
-          <figure class="diptych-frame" data-open-id="19" tabindex="0" role="button" aria-label="View Holding the Konark Temple Spire Photograph">
-            <img src="./Screenshot 2026-11-28 at 2.58.34%E2%80%AFPM.png" alt="Smiling girl playfully holding the top of Konark Sun Temple in forced perspective" />
-          </figure>
-        </div>
-        <p class="diptych-story-caption">
-          From unhurried family lunches on stainless-steel thalis to playful forced-perspective snapshots beneath Odisha’s thirteenth-century stone spire.
-        </p>
-      </div>
-    </section>
-
-    <!-- 7. Family Love Notes & Memory Guestbook (Pixieset /contact/ Ivory Card Aesthetic) -->
+    <!-- 6. Compact Family Memory Notes -->
     <section class="memory-book-section" id="memory-book">
       <div class="memory-banner-header">
         <div class="memory-banner-overlay"></div>
         <div class="memory-banner-text">
-          <p class="tracked-subtitle light">LIVING ORAL HISTORY</p>
-          <h2 class="display-heading light">FAMILY LOVE NOTES &amp; MEMORY BOOK</h2>
-          <p>
-            Every time these photographs come out at the table, someone remembers a story nobody else wrote down — add your memory, date, or love note to keep it safe with the prints.
-          </p>
+          <p class="tracked-subtitle light">SHARED REMEMBRANCE</p>
+          <h2 class="display-heading light">FAMILY NOTES</h2>
         </div>
       </div>
 
@@ -343,27 +241,27 @@
         <form id="memoryForm" class="pixie-underline-form">
           <div class="form-split-two">
             <label class="underline-field">
-              <span>YOUR NAME / FAMILY RELATION *</span>
-              <input type="text" id="memAuthor" placeholder="e.g. Maa, Baba, Didi, Raila..." required />
+              <span>NAME *</span>
+              <input type="text" id="memAuthor" placeholder="Maa, Baba, Didi, Raila..." required />
             </label>
 
             <label class="underline-field">
-              <span>LINKED PHOTOGRAPH</span>
+              <span>PHOTOGRAPH</span>
               <select id="memPhotoSelect"></select>
             </label>
           </div>
 
           <label class="underline-field">
-            <span>YOUR MEMORY OR FAMILY LOVE NOTE *</span>
-            <textarea id="memText" rows="3" placeholder="Share who is in the frame, the year, a funny moment from that trip, or what this memory means to you..." required></textarea>
+            <span>MEMORY NOTE *</span>
+            <textarea id="memText" rows="2" placeholder="Add a date, name, or memory..." required></textarea>
           </label>
 
           <div class="form-submit-row">
-            <button type="submit" class="btn-sage">Save Note to Family Archive</button>
+            <button type="submit" class="btn-sage">Pin Note</button>
             <div class="archive-json-tools">
-              <button type="button" class="micro-link-btn" id="btnExportNotes">↓ Export Archive (.json)</button>
+              <button type="button" class="micro-link-btn" id="btnExportNotes">↓ Export</button>
               <label class="micro-link-btn">
-                ↑ Import (.json)
+                ↑ Import
                 <input type="file" id="inputImportNotes" accept="application/json" hidden />
               </label>
             </div>
@@ -371,7 +269,7 @@
         </form>
 
         <div class="saved-memories-divider">
-          <span>RECORDED FAMILY MEMORIES</span>
+          <span>FAMILY NOTES</span>
         </div>
 
         <div class="memories-wall" id="memoriesWall" aria-live="polite"></div>
@@ -379,19 +277,18 @@
     </section>
   </main>
 
-  <!-- Pixieset Minimal Gallery Footer -->
   <footer class="site-footer">
     <nav class="footer-nav" aria-label="Footer navigation">
       <a href="#top">HOME</a>
-      <a href="#family-love">OUR STORY</a>
+      <a href="#gallery">PHOTOGRAPHS</a>
       <a href="#memorabilia">MEMORABILIA</a>
-      <a href="#gallery">19 PRINTS</a>
-      <a href="#memory-book">MEMORY BOOK</a>
+      <a href="#family-love">FAMILY LOVE</a>
+      <a href="#memory-book">NOTES</a>
     </nav>
 
     <div class="footer-bottom-bar">
-      <p class="copyright-text">© 2026 Raila Family Archive · Preserved with Love</p>
-      <a href="#top" class="scroll-top-arrow" aria-label="Scroll back to top" title="Back to top">↑</a>
+      <p class="copyright-text">© 2026 Raila</p>
+      <a href="#top" class="scroll-top-arrow" aria-label="Scroll back to top">↑</a>
     </div>
   </footer>
 
@@ -403,27 +300,19 @@
       <header class="lb-header">
         <div class="lb-meta-left">
           <span class="lb-index" id="lbIndex">01 / 19</span>
-          <span class="lb-chapter-tag" id="lbChapterTag">JOURNEYS &amp; KONARK</span>
+          <span class="lb-chapter-tag" id="lbChapterTag">JOURNEYS</span>
           <span class="lb-playing-badge" id="lbPlayingBadge" hidden>● SLIDESHOW</span>
         </div>
 
         <div class="lb-actions-right">
-          <button type="button" class="lb-action" id="lbCompareUpscaled" hidden title="Toggle between untouched Original PNG and 4× Super-Resolution restoration">
-            ✦ COMPARE 4× RESTORED
+          <button type="button" class="lb-action" id="lbCompareUpscaled" hidden>
+            ✦ 4× RESTORED
           </button>
-          <button type="button" class="lb-action" id="lbZoomBtn" title="Zoom photograph">
-            ⊕ ZOOM
-          </button>
-          <button type="button" class="lb-action" id="lbRotateBtn" title="Rotate 90° clockwise (R)">
-            ⟳ ROTATE
-          </button>
-          <button type="button" class="lb-action lb-action-accent" id="lbFlipBtn" title="Flip photograph to read or write pencil notes on the back (F)">
-            ↻ BACK OF PRINT
-          </button>
-          <a class="lb-action" id="lbDownloadOrig" download title="Download untouched original PNG">
-            ↓ ORIGINAL PNG
-          </a>
-          <button type="button" class="lb-close-x" id="lbCloseBtn" aria-label="Close viewer (Esc)">✕</button>
+          <button type="button" class="lb-action" id="lbZoomBtn">⊕ ZOOM</button>
+          <button type="button" class="lb-action" id="lbRotateBtn">⟳ ROTATE</button>
+          <button type="button" class="lb-action lb-action-accent" id="lbFlipBtn">↻ BACK NOTE</button>
+          <a class="lb-action" id="lbDownloadOrig" download>↓ ORIGINAL</a>
+          <button type="button" class="lb-close-x" id="lbCloseBtn" aria-label="Close viewer">✕</button>
         </div>
       </header>
 
@@ -431,7 +320,6 @@
         <button type="button" class="lb-arrow lb-arrow-prev" id="lbPrev" aria-label="Previous photograph">←</button>
 
         <div class="lb-center-canvas">
-          <!-- Front of Photograph -->
           <div class="lb-photo-front" id="lbFrontView">
             <div class="lb-img-holder" id="lbImgHolder">
               <img id="lbMainImg" alt="" />
@@ -439,41 +327,40 @@
             <span class="lb-source-pill" id="lbSourcePill">ORIGINAL PRINT</span>
           </div>
 
-          <!-- Reverse of Photograph (Editable Archival Paper Back) -->
           <div class="lb-photo-back" id="lbBackView" hidden>
             <div class="photo-paper-reverse">
-              <div class="reverse-watermark">ARCHIVE PAPER · FAMILY KEEPSAKE</div>
+              <div class="reverse-watermark">FAMILY KEEPSAKE</div>
               <div class="reverse-top-row">
                 <span id="lbBackNumber">PRINT NO. 01</span>
                 <span id="lbBackDimensions"></span>
               </div>
 
               <label class="reverse-field">
-                <span>PHOTOGRAPH TITLE</span>
+                <span>TITLE</span>
                 <input type="text" id="backInputTitle" />
               </label>
 
               <div class="reverse-two-col">
                 <label class="reverse-field">
                   <span>YEAR / PLACE</span>
-                  <input type="text" id="backInputEra" placeholder="e.g. Konark Trip · Winter" />
+                  <input type="text" id="backInputEra" />
                 </label>
                 <label class="reverse-field">
-                  <span>FAMILY MEMBERS IN FRAME</span>
-                  <input type="text" id="backInputPeople" placeholder="Maa, Baba, Sisters..." />
+                  <span>PEOPLE</span>
+                  <input type="text" id="backInputPeople" />
                 </label>
               </div>
 
               <label class="reverse-field">
-                <span>PENCIL NOTE ON THE BACK OF PRINT</span>
-                <textarea id="backInputNote" rows="4"></textarea>
+                <span>PENCIL NOTE ON BACK</span>
+                <textarea id="backInputNote" rows="3"></textarea>
               </label>
 
               <div class="reverse-actions">
-                <span class="reverse-saved-msg" id="backSavedStatus">Saved in browser archive</span>
+                <span class="reverse-saved-msg" id="backSavedStatus">Saved locally</span>
                 <div class="reverse-btn-pair">
-                  <button type="button" class="btn-outline-bronze" id="btnFlipToPhoto">← View Front</button>
-                  <button type="button" class="btn-sage" id="btnSaveBackNote">Save Pencil Note</button>
+                  <button type="button" class="btn-outline-bronze" id="btnFlipToPhoto">← Front</button>
+                  <button type="button" class="btn-sage" id="btnSaveBackNote">Save</button>
                 </div>
               </div>
             </div>
@@ -493,27 +380,27 @@
     </div>
   </div>
 
-  <!-- Personalize Family Dedication Modal -->
+  <!-- Personalize Modal -->
   <div class="dedication-modal" id="dedicationModal" hidden aria-modal="true" role="dialog" aria-label="Personalize family archive">
     <div class="lb-backdrop" id="dedicationBackdrop"></div>
     <form class="dedication-card" id="dedicationForm">
-      <p class="tracked-subtitle">CUSTOMIZE ARCHIVE</p>
-      <h3 class="section-heading">PERSONALIZE FAMILY DEDICATION</h3>
+      <p class="tracked-subtitle">PERSONALIZE</p>
+      <h3 class="section-heading">FAMILY DEDICATION</h3>
       <label class="underline-field">
-        <span>HEADER WORDMARK</span>
+        <span>WORDMARK</span>
         <input type="text" id="inputBrandWordmark" required />
       </label>
       <label class="underline-field">
-        <span>STORY HEADING</span>
+        <span>HEADING</span>
         <input type="text" id="inputStoryHeading" required />
       </label>
       <label class="underline-field">
-        <span>FAMILY LOVE DEDICATION</span>
-        <textarea id="inputStoryDedication" rows="4" required></textarea>
+        <span>NOTE</span>
+        <textarea id="inputStoryDedication" rows="3" required></textarea>
       </label>
       <div class="dedication-actions">
         <button type="button" class="btn-outline-bronze" id="btnCancelDedication">Cancel</button>
-        <button type="submit" class="btn-sage">Save Changes</button>
+        <button type="submit" class="btn-sage">Save</button>
       </div>
     </form>
   </div>

@@ -393,7 +393,7 @@ main,
    -------------------------------------------------------------------------- */
 .hero-triptych-section {
   position: relative;
-  padding: 8px 0 84px;
+  padding: 4px 0 36px;
   overflow: hidden;
 }
 
@@ -488,7 +488,7 @@ main,
    2. Background Showing Family Love — Watercolor Mural Section
    -------------------------------------------------------------------------- */
 .family-love-section {
-  padding: 20px var(--page-inset) 96px;
+  padding: 8px var(--page-inset) 76px;
   max-width: var(--max-width);
   margin: 0 auto;
 }
@@ -498,7 +498,7 @@ main,
   background-color: var(--bg-ivory);
   border: 1px solid var(--line-sand);
   overflow: hidden;
-  min-height: 520px;
+  min-height: 360px;
   display: flex;
   align-items: center;
   box-shadow: 0 20px 50px rgba(85, 65, 40, 0.05);
@@ -634,7 +634,7 @@ main,
 
 .memorabilia-canvas-wrap {
   position: relative;
-  padding: 88px 0;
+  padding: 60px 0;
   border-top: 1px solid var(--line-sand);
   border-bottom: 1px solid var(--line-sand);
   overflow: hidden;
@@ -1091,12 +1091,12 @@ main,
 
 .memory-banner-header {
   position: relative;
-  min-height: 340px;
+  min-height: 230px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 56px var(--page-inset) 108px;
+  padding: 40px var(--page-inset) 88px;
   background-image: url('./Screenshot 2026-11-28 at 2.57.31%E2%80%AFPM.png');
   background-size: cover;
   background-position: center 48%;
